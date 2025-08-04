@@ -1,0 +1,31 @@
+/node_modules
+/.env
+/backened/node_modules
+/backened/node_modules/bcrypt.js
+/backened/node_modules
+# Node modules
+**/node_modules/
+
+# Build output
+**/build/
+**/dist/
+
+# Environment files
+**/.env
+**/.env.*
+
+# Logs
+**/*.log
+**/logs/
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test coverage
+**/coverage/
+
+# Others
+*.local
